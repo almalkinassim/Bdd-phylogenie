@@ -1,0 +1,2 @@
+Nom Animal: dragon bleu | Taxonomie:  | region animal: AFS,EUS,AMN | regime alimentaie: Hydres | statut de conservation: NE | null
+Nom Animal: pigeon colombin | Taxonomie: Chordata | Aves | Columbiformes | Columbidae | Columba | oenas | region animal: EUW | regime alimentaie: herbivore, insectivore | statut de conservation: LC | IDExp: 1

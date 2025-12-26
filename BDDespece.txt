@@ -1,0 +1,7 @@
+Mollusca | Gastropoda | Nudibranchia | Glaucidae | Glaucus | atlanticus
+Chordata | Aves | Columbiformes | Columbidae | Columba | oenas
+Chordata | Mammalia | Rodentia | Cuniculidae | Cuniculus | paca
+Chordata | Mammalia | Carnivora | Felidae | Panthera | onca
+Chordata | Mammalia | Carnivora | Felidae | Panthera | leo
+Chordata | Aves | Trogoniformes | Trogonidae | Pharomachrus | mocinno
+Arthropoda | Arachnida | Araneae | Theraphosidae | Aphonopelma | seemanni

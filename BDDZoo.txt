@@ -1,0 +1,3 @@
+IDZoo: 1 | NomZoo: DUPONT | IDExp: 1
+IDZoo: 2 | NomZoo: ROBLES-ARCE | IDExp: 3
+IDZoo: 4 | NomZoo: DIAZ

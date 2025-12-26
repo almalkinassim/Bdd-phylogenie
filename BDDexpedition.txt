@@ -1,0 +1,2 @@
+IDExp: 1 | nomexp:exploration animal evry flore | date de debut: 2025-05-20 | date de fin : 2025-05-22 | regions explorees: EUN
+IDExp: 3 | nomexp:Tour AMCentre | date de debut: 2024-12-27 | date de fin : 2025-01-07 | regions explorees: AMC
